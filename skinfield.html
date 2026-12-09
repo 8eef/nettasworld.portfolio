@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skinfield — Netta Maresky</title>
+<meta name="description" content="Building the foundation of a creator marketing program for Skinfield.">
+<meta property="og:title" content="Skinfield — Netta Maresky">
+<meta property="og:description" content="Building the foundation of a creator marketing program for Skinfield.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<style>
+body{margin:0;background:#fff;color:#2B1D17;font-family:Geist,Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#2D5B8C}a:hover{color:#1F4470}
+::selection{background:#BFD9F2;color:#2B1D17}
+h1,h2,h3,h4{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em;text-wrap:balance}p{margin:0;text-wrap:pretty}button{font:inherit;cursor:pointer}
+em{font-style:italic}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);box-sizing:border-box}
+.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px}
+.h2{font-size:clamp(46px,6vw,80px);line-height:.95}
+.intro{font-size:18px;line-height:1.6;color:#6B5B52;max-width:460px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+.tile{position:relative;border-radius:28px;padding:32px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;min-width:0}
+.blue{background:#DCEBF9}.latte{background:#EFE6DD}.milk{background:#F7F3EF}.esp{background:#2B1D17;color:#F3EAE1}
+.body{font-size:17px;line-height:1.6;color:#4E3F37}.esp .body{color:#CDBFB3}
+.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.08}
+.num{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(56px,6vw,84px);line-height:.9;white-space:nowrap}
+.cap{font-size:15px;line-height:1.45;color:#6B5B52}.esp .cap{color:#CDBFB3}
+.bul{display:flex;gap:12px;font-size:16px;line-height:1.5;color:#4E3F37}.bul:before{content:"";flex:none;width:7px;height:7px;margin-top:8px;border-radius:50%;background:#6FA3D8}
+.esp .bul{color:#E3D6CA}.esp .bul:before{background:#A9CBEF}
+.chip{padding:8px 14px;border-radius:999px;background:#fff;font-size:14px;font-weight:500;color:#4E3F37;white-space:nowrap}
+.shot{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 30px 60px -28px rgba(43,29,23,.45)}
+.bleed{margin:auto -32px -32px 0;padding-top:8px}.bleed .shot{border-radius:14px 0 0 0}
+.phone{border-radius:34px;background:#2B1D17;padding:7px;box-shadow:0 30px 60px -24px rgba(43,29,23,.55)}.phone img{display:block;width:100%;height:auto;border-radius:28px}
+.seg{display:inline-flex;align-self:flex-start;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 10px 24px -14px rgba(43,29,23,.35);flex-wrap:wrap}
+.seg button{min-height:38px;padding:0 16px;border:0;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;transition:background .25s,color .25s}
+.tile .zoom{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.tile:hover .zoom{transform:translateY(-8px)}
+.fan{position:relative}.fan>*{position:absolute;transform:rotate(var(--r,0deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}.fan>*:hover{transform:rotate(0deg) translateY(-14px) scale(1.04);z-index:5}
+.lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-4px);box-shadow:0 22px 44px -22px rgba(43,29,23,.4)}
+.go svg{transition:transform .2s}.go:hover svg{transform:translateX(4px)}.back svg{transition:transform .2s}.back:hover svg{transform:translateX(-4px)}
+.step{display:flex;flex-direction:column;gap:10px;flex:1 1 200px;min-width:0}
+.dot{width:44px;height:44px;border-radius:50%;background:#2B1D17;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',Georgia,serif;font-size:24px;position:relative;z-index:1}
+@keyframes up{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.26s}.d4{animation-delay:.36s}
+.sw{animation:fade .45s ease both}
+@supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
+@media (max-width:980px){.s2{grid-column:span 3}.s4{grid-column:span 6}}
+@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>sc-for,sc-if{display:contents}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="min-height: 100vh; background: #fff; overflow-x: hidden">
+<section style="background: linear-gradient(#EFE6DD 0, #EFE6DD calc(100% - 170px), #fff calc(100% - 170px)); border-radius: 0 0 0 0">
+<header class="wrap" style="padding-top: 22px; padding-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a class="back" href="index.html" style="display: flex; align-items: center; gap: 8px; padding: 10px 0; color: #2B1D17; font-size: 15px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>All work</a>
+<a href="index.html" class="serif" style="text-decoration: none; color: #2B1D17; font-size: 28px">Netta Maresky</a>
+</header>
+<div class="wrap" style="padding-top: 40px; display: flex; flex-direction: column; gap: 28px">
+<h1 class="in" style="font-size: clamp(68px, 10vw, 140px); line-height: .9; max-width: 1100px">Skinfield</h1>
+<div class="in d1" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px">
+<p style="font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: #4E3F37; max-width: 640px">A two-week project to build the foundation of a creator marketing program for a personalized skincare startup.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 480px"><span class="chip"><span style="color: #8C7D74; font-weight: 400">Focus</span> Influencer marketing, brand</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Timeline</span> Two weeks</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Platforms</span> Instagram, TikTok</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Tools</span> Notion, Modash</span></div>
+</div>
+<div class="in d2" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><div class="fan" style="height: 440px">
+<div style="--r: -7deg; left: 0%; top: 50px; width: min(400px, 52%)"><div style="; border-radius: 18px; background: #fff; box-shadow: 0 30px 60px -28px rgba(43,29,23,.45); overflow: hidden">
+<div style="height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 14px; border-bottom: 1px solid #EFE9E3"><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2B8A8"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2D9A0"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9DDB5"></span><span style="margin-left: 10px; font-size: 12px; color: #8C7D74">Notion</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px"><span class="serif" style="font-size: 32px; line-height: 1.05">Actor Academy</span><span style="font-size: 13px; color: #8C7D74; padding-bottom: 8px">A focused brief for on-camera talent</span><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>The product</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>The problem it solves</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Presenting it naturally</div></div>
+</div></div>
+<div style="--r: 4deg; left: 24%; top: 10px; width: min(400px, 52%)"><div style="; border-radius: 18px; background: #fff; box-shadow: 0 30px 60px -28px rgba(43,29,23,.45); overflow: hidden">
+<div style="height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 14px; border-bottom: 1px solid #EFE9E3"><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2B8A8"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2D9A0"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9DDB5"></span><span style="margin-left: 10px; font-size: 12px; color: #8C7D74">Notion</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px"><span class="serif" style="font-size: 32px; line-height: 1.05">Influencer Academy</span><span style="font-size: 13px; color: #8C7D74; padding-bottom: 8px">Brand onboarding for established creators</span><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Skinfield’s story</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Partnership benefits</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Brand voice</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Monthly content ideas</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Posting requirements</div></div>
+</div></div>
+<div style="--r: -1.5deg; left: 48%; top: 64px; width: min(400px, 52%)"><div style="; border-radius: 18px; background: #fff; box-shadow: 0 30px 60px -28px rgba(43,29,23,.45); overflow: hidden">
+<div style="height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 14px; border-bottom: 1px solid #EFE9E3"><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2B8A8"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2D9A0"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #B9DDB5"></span><span style="margin-left: 10px; font-size: 12px; color: #8C7D74">Notion</span></div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 6px"><span class="serif" style="font-size: 32px; line-height: 1.05">UGC Creator Academy</span><span style="font-size: 13px; color: #8C7D74; padding-bottom: 8px">A complete playbook for UGC creators</span><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Account warm-up</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Filming</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Hooks</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Video structure</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Ready-to-use scripts</div><div style="display: flex; align-items: center; gap: 10px; min-height: 30px; font-size: 14px"><span style="width: 18px; height: 18px; flex: none; border-radius: 5px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>Pre-posting checklist</div></div>
+</div></div>
+</div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Overview</h2></div>
+<div class="bento">
+<div class="tile blue s4 rv" style=""><p class="lead">A creator program for a brand that shows users exactly what their skin needs.</p><p class="body">I joined Skinfield, a personalized skincare startup, for a two-week project to build the foundation of its creator marketing program. Skinfield’s patented at-home Analyzers and companion app show users exactly what their skin needs, and the brand was exploring creator content as a way to tell that story at scale.</p></div>
+<div class="tile esp s2 rv" style="justify-content: flex-end"><span class="num" style="color: #fff">2 weeks</span><span class="cap">From blank page to a ready-to-launch creator program</span></div>
+<div class="tile latte s2 rv" style="justify-content: flex-end; min-height: 230px"><span class="num">3</span><span class="cap">Notion academies, one for each type of creator</span></div>
+<div class="tile blue s2 rv" style="justify-content: flex-end; min-height: 230px"><span class="num">Top 20</span><span class="cap">Vetted creators, ready for the first outreach</span></div>
+<div class="tile milk s2 rv" style="justify-content: center"><p class="body">The project had two parts. The first was building training academies to onboard each type of creator the brand planned to work with. The second was researching and compiling a vetted list of influencers for the team’s first round of outreach.</p></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Objectives</h2></div>
+<div class="bento"><div class="tile blue s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">01</span><span style="font-size: 18px; line-height: 1.45">Translate the product and brand story into clear, repeatable guidance for creators</span></div><div class="tile latte s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">02</span><span style="font-size: 18px; line-height: 1.45">Give UGC creators, influencers and actors a resource tailored to how each of them works</span></div><div class="tile milk s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">03</span><span style="font-size: 18px; line-height: 1.45">Build a shortlist of influencers ready for outreach</span></div><div class="tile blue s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">04</span><span style="font-size: 18px; line-height: 1.45">Write outreach messaging for DM and email</span></div></div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Creator <em>academies</em></h2><p class="intro">I wrote and designed three Notion guides, each for a different audience. Pick one to open it.</p></div>
+<div class="tile latte s6 rv" style=""><div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{ academies }}" as="a" hint-placeholder-count="3">
+<button onClick="{{ a.pick }}" aria-pressed="{{ a.current }}" class="lift" style="border: 0; border-radius: 20px; background: {{a.bg}}; color: {{a.fg}}; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; text-align: left"><span class="serif" style="font-size: 30px; line-height: 1">{{a.name}}</span><span style="font-size: 14px; line-height: 1.5; opacity: .8">{{a.desc}}</span></button>
+</sc-for>
+</div>
+<div style="flex: 1.4 1 420px; min-width: 0; margin: 0 -32px -32px 0; border-radius: 18px 0 0 0; background: #fff; box-shadow: 0 30px 60px -28px rgba(43,29,23,.45); overflow: hidden; min-height: 420px">
+<div style="height: 40px; display: flex; align-items: center; gap: 7px; padding: 0 16px; border-bottom: 1px solid #EFE9E3"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2B8A8"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2D9A0"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #B9DDB5"></span><span style="margin-left: 12px; font-size: 12px; color: #8C7D74">Skinfield Creator Program</span></div>
+<div style="padding: 32px 36px; display: flex; flex-direction: column; gap: 8px">
+<span class="serif sw" style="font-size: 44px; line-height: 1">{{acadName}}</span>
+<span style="font-size: 15px; color: #8C7D74; padding-bottom: 14px">{{acadCaption}}</span>
+<sc-for list="{{ acadItems }}" as="it" hint-placeholder-count="6">
+<div class="sw" style="display: flex; align-items: center; gap: 12px; min-height: 40px; font-size: 17px; border-bottom: 1px solid #F3EEE9"><span style="width: 20px; height: 20px; flex: none; border-radius: 6px; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>{{it.t}}</div>
+</sc-for>
+</div>
+</div>
+</div></div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Influencer <em>research</em></h2></div>
+<div class="bento">
+<div class="tile blue s3 rv" style="justify-content: center"><div style="display: flex; flex-direction: column; gap: 10px"><div style="width: 100%; min-height: 58px; border-radius: 16px; background: #fff; color: #2B1D17; padding: 12px 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 2px"><span style="font-size: 16px; font-weight: 600">Creators on Instagram and TikTok</span><span style="font-size: 13px; opacity: .75">The starting pool</span></div><div style="width: 80%; min-height: 58px; border-radius: 16px; background: #fff; color: #2B1D17; padding: 12px 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 2px"><span style="font-size: 16px; font-weight: 600">Vetted with Modash</span><span style="font-size: 13px; opacity: .75">Followers, engagement rate, typical views, likes and comments</span></div><div style="width: 58%; min-height: 58px; border-radius: 16px; background: #2B1D17; color: #fff; padding: 12px 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 2px"><span style="font-size: 16px; font-weight: 600">Top 20</span><span style="font-size: 13px; opacity: .75">Above the expected rate for their size</span></div></div></div>
+<div class="tile milk s3 rv" style=""><p class="lead">From a long list to a Top 20, plus the first message they’d get.</p><div style="display: flex; flex-direction: column; gap: 10px"><div class="bul"><span>Researched and evaluated creators across Instagram and TikTok, tracking followers, engagement rate (via Modash) and typical views, likes and comments</span></div><div class="bul"><span>Narrowed the pool to a Top 20 by comparing each creator’s engagement against the expected rate for their follower count</span></div><div class="bul"><span>Wrote the DM and email pitch for first contact</span></div></div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Outcome</h2></div>
+<div class="bento"><div class="tile esp s6 rv" style="padding: clamp(32px, 5vw, 64px); gap: 24px"><p class="serif" style="font-size: clamp(34px, 4.2vw, 58px); line-height: 1.05; color: #fff; max-width: 980px">A ready-to-launch framework for whenever Skinfield returns to creator partnerships.</p><p class="body" style="max-width: 760px">The academies and influencer shortlist were completed and ready for outreach. As the project wrapped up, Skinfield chose to prioritize other initiatives, and the creator program was put on hold for now.</p></div></div>
+</section><section class="sec" style="padding-bottom: 56px">
+<div class="bento">
+<a class="tile esp s4 lift rv" href="sosa.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">Next project</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">SOSA &amp; NJ BASE<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="tile blue s2 lift rv" href="mailto:netta.maresky@gmail.com" style="text-decoration: none; color: #2B1D17; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #6B5B52">Like what you see?</span><span class="serif" style="font-size: clamp(40px, 5vw, 64px); line-height: 1">Get in touch</span></a>
+</div>
+</section>
+<footer class="wrap" style="padding-top: 8px; padding-bottom: 40px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #8C7D74">
+<span>©2026 Netta Maresky. All rights reserved.</span>
+<a href="index.html" style="color: #8C7D74">Back to all work</a>
+</footer>
+</div>
+</template>
+<script src="dc.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.state || {};
+    const sel = s.sel ?? 0;
+    const data = [
+      { name: 'UGC Creator Academy', caption: 'A complete playbook for UGC creators', desc: 'Warm-up, filming, hooks, structure, scripts and a pre-posting checklist.', items: ['Account warm-up', 'Filming', 'Hooks', 'Video structure', 'Ready-to-use scripts', 'Pre-posting checklist'] },
+      { name: 'Influencer Academy', caption: 'Brand onboarding for established creators', desc: 'Skinfield’s story, partnership benefits, brand voice and posting requirements.', items: ['Skinfield’s story', 'Partnership benefits', 'Brand voice', 'Monthly content ideas', 'Posting requirements'] },
+      { name: 'Actor Academy', caption: 'A focused brief for on-camera talent', desc: 'The product, the problem it solves and how to present it naturally.', items: ['The product', 'The problem it solves', 'How to present it naturally'] }
+    ];
+    return {
+      academies: data.map((a, i) => ({ name: a.name, desc: a.desc, current: i === sel ? 'true' : 'false', pick: () => this.setState({ sel: i }), bg: i === sel ? '#2B1D17' : '#fff', fg: i === sel ? '#fff' : '#2B1D17' })),
+      acadName: data[sel].name, acadCaption: data[sel].caption,
+      acadItems: data[sel].items.map((t) => ({ t }))
+    };
+  }
+}
+mountPage(Component);
+</script>
+</body>
+</html>

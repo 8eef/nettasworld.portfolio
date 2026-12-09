@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nanobébé — Netta Maresky</title>
+<meta name="description" content="Cross-platform social, influencer and research work for Nanobébé.">
+<meta property="og:title" content="Nanobébé — Netta Maresky">
+<meta property="og:description" content="Cross-platform social, influencer and research work for Nanobébé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<style>
+body{margin:0;background:#fff;color:#2B1D17;font-family:Geist,Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#2D5B8C}a:hover{color:#1F4470}
+::selection{background:#BFD9F2;color:#2B1D17}
+h1,h2,h3,h4{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em;text-wrap:balance}p{margin:0;text-wrap:pretty}button{font:inherit;cursor:pointer}
+em{font-style:italic}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);box-sizing:border-box}
+.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px}
+.h2{font-size:clamp(46px,6vw,80px);line-height:.95}
+.intro{font-size:18px;line-height:1.6;color:#6B5B52;max-width:460px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+.tile{position:relative;border-radius:28px;padding:32px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;min-width:0}
+.blue{background:#DCEBF9}.latte{background:#EFE6DD}.milk{background:#F7F3EF}.esp{background:#2B1D17;color:#F3EAE1}
+.body{font-size:17px;line-height:1.6;color:#4E3F37}.esp .body{color:#CDBFB3}
+.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.08}
+.num{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(56px,6vw,84px);line-height:.9;white-space:nowrap}
+.cap{font-size:15px;line-height:1.45;color:#6B5B52}.esp .cap{color:#CDBFB3}
+.bul{display:flex;gap:12px;font-size:16px;line-height:1.5;color:#4E3F37}.bul:before{content:"";flex:none;width:7px;height:7px;margin-top:8px;border-radius:50%;background:#6FA3D8}
+.esp .bul{color:#E3D6CA}.esp .bul:before{background:#A9CBEF}
+.chip{padding:8px 14px;border-radius:999px;background:#fff;font-size:14px;font-weight:500;color:#4E3F37;white-space:nowrap}
+.shot{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 30px 60px -28px rgba(43,29,23,.45)}
+.bleed{margin:auto -32px -32px 0;padding-top:8px}.bleed .shot{border-radius:14px 0 0 0}
+.phone{border-radius:34px;background:#2B1D17;padding:7px;box-shadow:0 30px 60px -24px rgba(43,29,23,.55)}.phone img{display:block;width:100%;height:auto;border-radius:28px}
+.seg{display:inline-flex;align-self:flex-start;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 10px 24px -14px rgba(43,29,23,.35);flex-wrap:wrap}
+.seg button{min-height:38px;padding:0 16px;border:0;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;transition:background .25s,color .25s}
+.tile .zoom{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.tile:hover .zoom{transform:translateY(-8px)}
+.fan{position:relative}.fan>*{position:absolute;transform:rotate(var(--r,0deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}.fan>*:hover{transform:rotate(0deg) translateY(-14px) scale(1.04);z-index:5}
+.lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-4px);box-shadow:0 22px 44px -22px rgba(43,29,23,.4)}
+.go svg{transition:transform .2s}.go:hover svg{transform:translateX(4px)}.back svg{transition:transform .2s}.back:hover svg{transform:translateX(-4px)}
+.step{display:flex;flex-direction:column;gap:10px;flex:1 1 200px;min-width:0}
+.dot{width:44px;height:44px;border-radius:50%;background:#2B1D17;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',Georgia,serif;font-size:24px;position:relative;z-index:1}
+@keyframes up{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.26s}.d4{animation-delay:.36s}
+.sw{animation:fade .45s ease both}
+@supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
+@media (max-width:980px){.s2{grid-column:span 3}.s4{grid-column:span 6}}
+@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>sc-for,sc-if{display:contents}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="min-height: 100vh; background: #fff; overflow-x: hidden">
+<section style="background: linear-gradient(#EFE6DD 0, #EFE6DD calc(100% - 300px), #fff calc(100% - 300px)); border-radius: 0 0 0 0">
+<header class="wrap" style="padding-top: 22px; padding-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a class="back" href="index.html" style="display: flex; align-items: center; gap: 8px; padding: 10px 0; color: #2B1D17; font-size: 15px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>All work</a>
+<a href="index.html" class="serif" style="text-decoration: none; color: #2B1D17; font-size: 28px">Netta Maresky</a>
+</header>
+<div class="wrap" style="padding-top: 40px; display: flex; flex-direction: column; gap: 28px">
+<h1 class="in" style="font-size: clamp(68px, 10vw, 140px); line-height: .9; max-width: 1100px">Nanobébé</h1>
+<div class="in d1" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px">
+<p style="font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: #4E3F37; max-width: 640px">Cross-platform marketing across social media, influencer partnerships and product research, with scalable systems for content planning and growth in international markets.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 480px"><span class="chip"><span style="color: #8C7D74; font-weight: 400">Focus</span> Brand, digital marketing</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Markets</span> Global, UK, Israel</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Platforms</span> Instagram, TikTok</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Tools</span> Later, Canva, Shopify, Slides</span></div>
+</div>
+<div class="in d2" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><img class="shot" src="images/nanocover.jpg" alt="Nanobébé social media case study cover" style="border-radius: 24px; box-shadow: 0 40px 80px -36px rgba(43,29,23,.55)"><div class="hide-sm in d4" style="position: absolute; left: clamp(20px, 4vw, 40px); bottom: 36px; width: 230px; border-radius: 22px; background: #2B1D17; color: #F3EAE1; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px -20px rgba(43,29,23,.6); z-index: 2"><span class="serif" style="font-size: 54px; line-height: 1; color: #fff; white-space: nowrap">3 markets</span><span style="font-size: 14px; line-height: 1.4; color: #CDBFB3">Global, UK and a new Israel account</span></div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Objectives</h2></div>
+<div class="bento"><div class="tile blue s2 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">01</span><span style="font-size: 18px; line-height: 1.45">Increase social media consistency and engagement</span></div><div class="tile latte s2 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">02</span><span style="font-size: 18px; line-height: 1.45">Build structured content workflows across platforms</span></div><div class="tile milk s2 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">03</span><span style="font-size: 18px; line-height: 1.45">Expand influencer and UGC pipelines</span></div><div class="tile blue s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">04</span><span style="font-size: 18px; line-height: 1.45">Support product development through competitive research</span></div><div class="tile latte s3 rv" style="justify-content: space-between; min-height: 220px"><span class="num" style="color: #2D5B8C">05</span><span style="font-size: 18px; line-height: 1.45">Help launch a localized Instagram presence for Israel</span></div></div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Social <em>strategy</em></h2><p class="intro">I managed and supported content for Nanobébé global and Nanobébé UK across Instagram and TikTok.</p></div>
+<div class="bento">
+<div class="tile milk s2 rv" style=""><p class="lead">A monthly system, from plan to post.</p><div style="display: flex; flex-direction: column; gap: 10px"><div class="bul"><span>Created monthly content calendars and scheduled posts in Later</span></div><div class="bul"><span>Designed posts and carousels in Canva</span></div><div class="bul"><span>Wrote captions aligned with brand voice and campaign goals</span></div><div class="bul"><span>Planned and structured Instagram Stories in advance</span></div><div class="bul"><span>Sourced and curated UGC to improve authenticity and engagement</span></div><div class="bul"><span>Recruited creators to the Shopify affiliate program</span></div></div></div>
+<div class="tile blue s4 rv" style="gap: 24px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; position: relative; z-index: 2"><span style="padding: 10px 16px; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600">1 · Monthly strategy in Google Slides</span><span style="color: #2D5B8C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="padding: 10px 16px; border-radius: 999px; background: #2B1D17; color: #fff; font-size: 14px; font-weight: 600">2 · Scheduled in Later</span></div><div class="fan" style="height: 400px; margin-right: -60px"><div style="--r: -4deg; left: 0%; top: 30px; width: 64%"><img class="shot" src="images/plan1.jpg" alt="Monthly content plan slide: 20 May" loading="lazy" style=""></div><div style="--r: 2deg; left: 20%; top: 0px; width: 64%"><img class="shot" src="images/plan2.jpg" alt="Monthly content plan slide: 22 May reel" loading="lazy" style=""></div><div style="--r: -1deg; left: 40%; top: 60px; width: 64%"><img class="shot" src="images/plan3.jpg" alt="Monthly content plan slide: 27 May" loading="lazy" style=""></div></div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Influencers <em>&amp; affiliates</em></h2></div>
+<div class="bento">
+<div class="tile latte s3 rv" style=""><p class="lead">A pipeline of creators making branded content and driving traffic.</p><div style="display: flex; flex-direction: column; gap: 10px"><div class="bul"><span>Identified and recruited influencers with Shopify tools</span></div><div class="bul"><span>Sent PR packages to selected creators</span></div><div class="bul"><span>Created and tracked affiliate codes in Shopify</span></div></div></div>
+<div class="tile blue s3 rv" style="justify-content: center"><span class="cap">The outreach message I wrote</span><div style="border-radius: 22px; background: #fff; box-shadow: 0 30px 60px -28px rgba(43,29,23,.4); padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #DCEBF9; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #2D5B8C">N</span><div style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 700">Nanobébé</span><span style="font-size: 12px; color: #8C7D74">Creator outreach</span></div></div>
+<div style="padding: 16px 18px; border-radius: 20px 20px 20px 6px; background: #F3EEE9; font-size: 15px; line-height: 1.55; color: #34241B; display: flex; flex-direction: column; gap: 8px"><strong>Nanobébé wants to send you a FREE gift</strong><span>Hello, we would love to offer you a FREE gift from us. You’ll also receive an exclusive discount code to share with your followers, who can save 10% when they use your code.</span><span>Best, Nanobébé Team</span></div>
+</div></div>
+<div class="tile milk s6 rv" style="max-height: 560px"><span class="cap">Influencer and affiliate tracking</span><div class="bleed"><img class="shot zoom" src="images/sheet.jpg" alt="Influencer and affiliate tracking spreadsheet" loading="lazy" style=""></div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Israel <em>launch</em></h2><p class="intro">I contributed to the early-stage launch strategy for Nanobébé’s Israeli Instagram presence.</p></div>
+<div class="bento">
+<div class="tile blue s2 rv" style=""><p class="lead">A localized account, planned before day one.</p><div style="display: flex; flex-direction: column; gap: 10px"><div class="bul"><span>Drafted a localized launch plan</span></div><div class="bul"><span>Researched and shortlisted relevant Israeli influencers</span></div><div class="bul"><span>Helped define pre-launch content direction</span></div></div></div>
+<div class="tile latte s4 rv" style="height: 560px"><div style="display: flex; justify-content: center; gap: 22px; margin-bottom: -120px"><div class="phone zoom" style="width: 230px; transform: rotate(-3deg)"><img class="" src="images/grid1.jpg" alt="Nanobébé Israel Instagram launch grid" loading="lazy" style=""></div><div class="phone zoom" style="width: 230px; margin-top: 48px; transform: rotate(3deg)"><img class="" src="images/grid2.jpg" alt="Nanobébé Israel Instagram profile" loading="lazy" style=""></div></div></div>
+<div class="tile milk s6 rv" style="max-height: 520px"><span class="cap">Israeli influencer target list</span><div class="bleed"><img class="shot zoom" src="images/targets.jpg" alt="Israeli influencer target list" loading="lazy" style=""></div></div>
+</div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Product <em>research</em></h2><p class="intro">Two research projects. Pick one to see what it covered.</p></div>
+<div class="tile blue s6 rv" style=""><div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div class="seg"><sc-for list="{{ studies }}" as="t" hint-placeholder-count="2"><button onClick="{{ t.pick }}" aria-pressed="{{ t.current }}" style="background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button></sc-for></div>
+<h3 class="sw" style="font-size: clamp(36px, 3.6vw, 50px); line-height: 1">{{studyTitle}}</h3>
+<p class="body sw">{{studyText}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{ studyFocus }}" as="f" hint-placeholder-count="4"><span class="chip sw">{{f.t}}</span></sc-for></div>
+<p class="cap" style="margin-top: auto">Insights informed both product iteration and messaging strategy, aligning features with market expectations and regional consumer needs.</p>
+</div>
+<div style="flex: 1.3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px; margin-right: -32px">
+<sc-if value="{{ isS0 }}" hint-placeholder-val="{{ true }}"><img class="shot sw" src="images/monitor1.jpg" alt="Baby monitor competitor research slides" loading="lazy" style="border-radius: 14px 0 0 14px"><img class="shot sw" src="images/monitor2.jpg" alt="Baby monitor feature comparison slides" loading="lazy" style="border-radius: 14px 0 0 14px; margin-top: 12px"></sc-if>
+<sc-if value="{{ isS1 }}" hint-placeholder-val="{{ false }}"><img class="shot sw" src="images/milk.jpg" alt="Breast milk storage bag market analysis" loading="lazy" style="border-radius: 14px 0 0 14px"></sc-if>
+</div>
+</div></div>
+</section><section class="sec">
+<div class="shead rv"><h2 class="h2">Impact</h2></div>
+<div class="bento"><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Built structured, repeatable content workflows across platforms</span></div><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Improved consistency in posting and brand messaging</span></div><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Expanded influencer outreach and UGC integration</span></div><div class="tile milk s3 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Contributed to the international market expansion strategy</span></div><div class="tile milk s3 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Supported product innovation through user- and competitor-driven insights</span></div></div>
+</section><section class="sec" style="padding-bottom: 56px">
+<div class="bento">
+<a class="tile esp s4 lift rv" href="wix.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">Next: microcopy case study</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">Wix AI Image Generator<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="tile blue s2 lift rv" href="mailto:netta.maresky@gmail.com" style="text-decoration: none; color: #2B1D17; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #6B5B52">Like what you see?</span><span class="serif" style="font-size: clamp(40px, 5vw, 64px); line-height: 1">Get in touch</span></a>
+</div>
+</section>
+<footer class="wrap" style="padding-top: 8px; padding-bottom: 40px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #8C7D74">
+<span>©2026 Netta Maresky. All rights reserved.</span>
+<a href="index.html" style="color: #8C7D74">Back to all work</a>
+</footer>
+</div>
+</template>
+<script src="dc.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.state || {};
+    const sel = s.sel ?? 0;
+    const data = [
+      { tab: 'Baby monitors', title: 'Baby monitor competitor analysis', text: 'Competitor analysis of baby monitor brands to support development of the Aura Baby Monitor, summarized in a market research presentation.', focus: ['Feature comparisons', 'Customer pain points', 'Marketing positioning', 'Opportunities for differentiation'] },
+      { tab: 'Milk storage bags', title: 'Breast milk storage bags in Israel', text: 'Research into breast milk storage bags in the Israeli market to understand local competitors, pricing strategies and consumer preferences, including how global and regional brands differentiate.', focus: ['Storage design', 'Safety', 'Convenience', 'Pricing strategies'] }
+    ];
+    const d = data[sel];
+    return {
+      studies: data.map((x, i) => ({ label: x.tab, current: i === sel ? 'true' : 'false', pick: () => this.setState({ sel: i }), bg: i === sel ? '#2B1D17' : 'transparent', fg: i === sel ? '#fff' : '#6B5B52' })),
+      studyTitle: d.title, studyText: d.text, studyFocus: d.focus.map((t) => ({ t })), isS0: sel === 0, isS1: sel === 1
+    };
+  }
+}
+mountPage(Component);
+</script>
+</body>
+</html>
