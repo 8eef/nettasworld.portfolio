@@ -17,8 +17,8 @@ a{color:#2D5B8C}a:hover{color:#1F4470}
 h1,h2,h3,h4{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em;text-wrap:balance}p{margin:0;text-wrap:pretty}button{font:inherit;cursor:pointer}
 em{font-style:italic}
 .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
-.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);box-sizing:border-box}
-.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;display:flex;flex-direction:column;gap:28px}
 .shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px}
 .h2{font-size:clamp(46px,6vw,80px);line-height:.95}
 .intro{font-size:18px;line-height:1.6;color:#6B5B52;max-width:460px}
@@ -27,7 +27,7 @@ em{font-style:italic}
 .tile{position:relative;border-radius:28px;padding:32px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;min-width:0}
 .blue{background:#DCEBF9}.latte{background:#EFE6DD}.milk{background:#F7F3EF}.esp{background:#2B1D17;color:#F3EAE1}
 .body{font-size:17px;line-height:1.6;color:#4E3F37}.esp .body{color:#CDBFB3}
-.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.08}
+.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.12}
 .num{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(56px,6vw,84px);line-height:.9;white-space:nowrap}
 .cap{font-size:15px;line-height:1.45;color:#6B5B52}.esp .cap{color:#CDBFB3}
 .bul{display:flex;gap:12px;font-size:16px;line-height:1.5;color:#4E3F37}.bul:before{content:"";flex:none;width:7px;height:7px;margin-top:8px;border-radius:50%;background:#6FA3D8}
@@ -43,6 +43,10 @@ em{font-style:italic}
 .lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-4px);box-shadow:0 22px 44px -22px rgba(43,29,23,.4)}
 .go svg{transition:transform .2s}.go:hover svg{transform:translateX(4px)}.back svg{transition:transform .2s}.back:hover svg{transform:translateX(-4px)}
 .step{display:flex;flex-direction:column;gap:10px;flex:1 1 200px;min-width:0}
+:focus-visible{outline:2px solid #2D5B8C;outline-offset:3px;border-radius:6px}.esp :focus-visible,.esp:focus-visible{outline-color:#A9CBEF}
+.hero{background:linear-gradient(var(--hb) 0,var(--hb) calc(100% - var(--cut)),#fff calc(100% - var(--cut)))}
+.nx{width:30px;height:30px;flex:none}
+.phones{align-items:flex-start}
 .dot{width:44px;height:44px;border-radius:50%;background:#2B1D17;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',Georgia,serif;font-size:24px;position:relative;z-index:1}
 @keyframes up{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -50,7 +54,12 @@ em{font-style:italic}
 .sw{animation:fade .45s ease both}
 @supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
 @media (max-width:980px){.s2{grid-column:span 3}.s4{grid-column:span 6}}
-@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}}
+@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}
+.hero{--cut:96px!important}.cover{padding-left:0!important}
+.tile:not(a){min-height:0!important}a.tile{min-height:180px!important}[style*="--mh"]{height:var(--mh)!important}
+.cover .fan>*{width:min(260px,74%)!important}.cover .fan>:nth-child(1){left:0!important}.cover .fan>:nth-child(2){left:13%!important}.cover .fan>:nth-child(3){left:26%!important}
+.seg{border-radius:24px}.seg button{padding:0 12px;font-size:13px}.lbl{font-size:17px!important;padding:0 18px!important;max-width:100%}.phones .phone{width:calc((100vw - 120px) / 2)!important}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style>sc-for,sc-if{display:contents}</style>
@@ -59,7 +68,7 @@ em{font-style:italic}
 <div id="app"></div>
 <template id="tpl">
 <div style="min-height: 100vh; background: #fff; overflow-x: hidden">
-<section style="background: linear-gradient(#DCEBF9 0, #DCEBF9 calc(100% - 300px), #fff calc(100% - 300px)); border-radius: 0 0 0 0">
+<section class="hero" style="--hb: #DCEBF9; --cut: 300px">
 <header class="wrap" style="padding-top: 22px; padding-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
 <a class="back" href="index.html" style="display: flex; align-items: center; gap: 8px; padding: 10px 0; color: #2B1D17; font-size: 15px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>All work</a>
 <a href="index.html" class="serif" style="text-decoration: none; color: #2B1D17; font-size: 28px">Netta Maresky</a>
@@ -70,7 +79,7 @@ em{font-style:italic}
 <p style="font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: #4E3F37; max-width: 640px">Social media management, content creation, website optimization and AI-assisted marketing workflows for two brands in the innovation ecosystem.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 480px"><span class="chip"><span style="color: #8C7D74; font-weight: 400">Focus</span> B2B digital marketing, UX</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Timeline</span> Aug – Oct 2026</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Channel</span> LinkedIn, website</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Brands</span> SOSA, NJ BASE</span></div>
 </div>
-<div class="in d2" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><img class="shot" src="images/sosacover.jpg" alt="SOSA LinkedIn content cover" style="border-radius: 24px; box-shadow: 0 40px 80px -36px rgba(43,29,23,.55)"><div class="hide-sm in d4" style="position: absolute; left: clamp(20px, 4vw, 40px); bottom: 36px; width: 230px; border-radius: 22px; background: #2B1D17; color: #F3EAE1; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px -20px rgba(43,29,23,.6); z-index: 2"><span class="serif" style="font-size: 54px; line-height: 1; color: #fff; white-space: nowrap">+33.71%</span><span style="font-size: 14px; line-height: 1.4; color: #CDBFB3">NJ BASE LinkedIn growth in three months</span></div></div>
+<div class="in d2 cover" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><img class="shot" src="images/sosacover.jpg" alt="SOSA LinkedIn content cover" style="border-radius: 24px; box-shadow: 0 40px 80px -36px rgba(43,29,23,.55)"><div class="hide-sm in d4" style="position: absolute; left: clamp(20px, 4vw, 40px); bottom: 36px; width: 230px; border-radius: 22px; background: #2B1D17; color: #F3EAE1; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 24px 48px -20px rgba(43,29,23,.6); z-index: 2"><span class="serif" style="font-size: 54px; line-height: 1; color: #fff; white-space: nowrap">+33.71%</span><span style="font-size: 14px; line-height: 1.4; color: #CDBFB3">NJ BASE LinkedIn growth in three months</span></div></div>
 </div>
 </section><section class="sec">
 <div class="shead rv"><h2 class="h2">Overview</h2></div>
@@ -87,7 +96,7 @@ em{font-style:italic}
 <div class="shead rv"><h2 class="h2">SOSA content <em>&amp; brand</em></h2><p class="intro">I managed LinkedIn content for SOSA, communicating its role within the global innovation ecosystem. Hover a post to pick it up.</p></div>
 <div class="bento">
 <div class="tile latte s2 rv" style=""><p class="lead">Posts, carousels and graphics for a B2B audience.</p><div style="display: flex; flex-direction: column; gap: 10px"><div class="bul"><span>Created LinkedIn posts and supporting visual assets</span></div><div class="bul"><span>Kept brand communication and posting activity consistent</span></div><div class="bul"><span>Adapted messaging to a professional B2B audience</span></div><div class="bul"><span>Communicated company initiatives, updates and industry content</span></div></div><a class="go" href="https://www.linkedin.com/posts/sosa_bulk-1-carousels-13-activity-7513958159737262080-JF_X" style="margin-top: auto; align-self: flex-start; display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: #2B1D17; color: #fff; font-size: 15px; font-weight: 600; text-decoration: none">Full carousel on LinkedIn<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a></div>
-<div class="tile blue s4 rv" style="padding: 24px; min-height: 540px"><div class="fan" style="height: 470px; "><div style="--r: -6deg; left: 2%; top: 40px; width: 30%"><img class="shot" src="images/singapore.jpg" alt="SOSA post: Take your company to Asia through Singapore" loading="lazy" style=""></div><div style="--r: 3deg; left: 24%; top: 80px; width: 30%"><img class="shot" src="images/questions.jpg" alt="SOSA carousel: The questions worth asking before your next technology search" loading="lazy" style=""></div><div style="--r: -2deg; left: 46%; top: 20px; width: 30%"><img class="shot" src="images/brazil.jpg" alt="SOSA graphic: 853 business opportunities identified in Brazil" loading="lazy" style=""></div><div style="--r: 5deg; left: 67%; top: 70px; width: 30%"><img class="shot" src="images/problem.jpg" alt="SOSA carousel: What problem are we trying to solve?" loading="lazy" style=""></div></div></div>
+<div class="tile blue s4 rv" style="padding: 24px; min-height: 540px"><div class="fan" style="height: 470px; --mh: 230px"><div style="--r: -6deg; left: 2%; top: 40px; width: 30%"><img class="shot" src="images/singapore.jpg" alt="SOSA post: Take your company to Asia through Singapore" loading="lazy" style=""></div><div style="--r: 3deg; left: 24%; top: 80px; width: 30%"><img class="shot" src="images/questions.jpg" alt="SOSA carousel: The questions worth asking before your next technology search" loading="lazy" style=""></div><div style="--r: -2deg; left: 46%; top: 20px; width: 30%"><img class="shot" src="images/brazil.jpg" alt="SOSA graphic: 853 business opportunities identified in Brazil" loading="lazy" style=""></div><div style="--r: 5deg; left: 67%; top: 70px; width: 30%"><img class="shot" src="images/problem.jpg" alt="SOSA carousel: What problem are we trying to solve?" loading="lazy" style=""></div></div></div>
 <div class="tile esp s3 rv" style="padding: 0; aspect-ratio: 16 / 9"><img class="zoom" src="images/wa1.jpg" alt="SOSA and Innofense accelerator launch graphic" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
 <div class="tile esp s3 rv" style="padding: 0; aspect-ratio: 16 / 9"><img class="zoom" src="images/wa2.jpg" alt="Israeli Ministry of Defense and SOSA launch announcement" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
 </div>
@@ -132,7 +141,7 @@ em{font-style:italic}
 <div class="bento"><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Managed LinkedIn content and creative assets across two brands</span></div><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Grew NJ BASE’s audience by 33.71% and identified the content that performed best</span></div><div class="tile milk s2 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Built experience in B2B social, copywriting and visual communication</span></div><div class="tile milk s3 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Audited website content and found ways to improve messaging and information hierarchy</span></div><div class="tile milk s3 rv" style="min-height: 170px"><span style="width: 34px; height: 34px; border-radius: 50%; background: #6FA3D8; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size: 19px; line-height: 1.4">Connected marketing strategy, digital communication and user-experience thinking</span></div></div>
 </section><section class="sec" style="padding-bottom: 56px">
 <div class="bento">
-<a class="tile esp s4 lift rv" href="nanobebe.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">Next project</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">Nanobébé<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="tile esp s4 lift rv" href="nanobebe.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">Next project</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">Nanobébé<svg class="nx" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="tile blue s2 lift rv" href="mailto:netta.maresky@gmail.com" style="text-decoration: none; color: #2B1D17; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #6B5B52">Like what you see?</span><span class="serif" style="font-size: clamp(40px, 5vw, 64px); line-height: 1">Get in touch</span></a>
 </div>
 </section>

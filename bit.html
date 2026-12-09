@@ -17,8 +17,8 @@ a{color:#2D5B8C}a:hover{color:#1F4470}
 h1,h2,h3,h4{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em;text-wrap:balance}p{margin:0;text-wrap:pretty}button{font:inherit;cursor:pointer}
 em{font-style:italic}
 .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
-.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);box-sizing:border-box}
-.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.sec{max-width:1200px;margin:0 auto;padding:96px clamp(20px,4vw,40px) 0;display:flex;flex-direction:column;gap:28px}
 .shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px}
 .h2{font-size:clamp(46px,6vw,80px);line-height:.95}
 .intro{font-size:18px;line-height:1.6;color:#6B5B52;max-width:460px}
@@ -27,7 +27,7 @@ em{font-style:italic}
 .tile{position:relative;border-radius:28px;padding:32px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;min-width:0}
 .blue{background:#DCEBF9}.latte{background:#EFE6DD}.milk{background:#F7F3EF}.esp{background:#2B1D17;color:#F3EAE1}
 .body{font-size:17px;line-height:1.6;color:#4E3F37}.esp .body{color:#CDBFB3}
-.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.08}
+.lead{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3.2vw,42px);line-height:1.12}
 .num{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(56px,6vw,84px);line-height:.9;white-space:nowrap}
 .cap{font-size:15px;line-height:1.45;color:#6B5B52}.esp .cap{color:#CDBFB3}
 .bul{display:flex;gap:12px;font-size:16px;line-height:1.5;color:#4E3F37}.bul:before{content:"";flex:none;width:7px;height:7px;margin-top:8px;border-radius:50%;background:#6FA3D8}
@@ -43,6 +43,10 @@ em{font-style:italic}
 .lift{transition:transform .25s,box-shadow .25s}.lift:hover{transform:translateY(-4px);box-shadow:0 22px 44px -22px rgba(43,29,23,.4)}
 .go svg{transition:transform .2s}.go:hover svg{transform:translateX(4px)}.back svg{transition:transform .2s}.back:hover svg{transform:translateX(-4px)}
 .step{display:flex;flex-direction:column;gap:10px;flex:1 1 200px;min-width:0}
+:focus-visible{outline:2px solid #2D5B8C;outline-offset:3px;border-radius:6px}.esp :focus-visible,.esp:focus-visible{outline-color:#A9CBEF}
+.hero{background:linear-gradient(var(--hb) 0,var(--hb) calc(100% - var(--cut)),#fff calc(100% - var(--cut)))}
+.nx{width:30px;height:30px;flex:none}
+.phones{align-items:flex-start}
 .dot{width:44px;height:44px;border-radius:50%;background:#2B1D17;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',Georgia,serif;font-size:24px;position:relative;z-index:1}
 @keyframes up{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -50,7 +54,12 @@ em{font-style:italic}
 .sw{animation:fade .45s ease both}
 @supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
 @media (max-width:980px){.s2{grid-column:span 3}.s4{grid-column:span 6}}
-@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}}
+@media (max-width:700px){.bento{grid-template-columns:minmax(0,1fr)}.s2,.s3,.s4,.s6{grid-column:auto}.tile{padding:24px}.bleed{margin:auto -24px -24px 0}.hide-sm{display:none!important}
+.hero{--cut:96px!important}.cover{padding-left:0!important}
+.tile:not(a){min-height:0!important}a.tile{min-height:180px!important}[style*="--mh"]{height:var(--mh)!important}
+.cover .fan>*{width:min(260px,74%)!important}.cover .fan>:nth-child(1){left:0!important}.cover .fan>:nth-child(2){left:13%!important}.cover .fan>:nth-child(3){left:26%!important}
+.seg{border-radius:24px}.seg button{padding:0 12px;font-size:13px}.lbl{font-size:17px!important;padding:0 18px!important;max-width:100%}.phones .phone{width:calc((100vw - 120px) / 2)!important}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style>sc-for,sc-if{display:contents}</style>
@@ -59,7 +68,7 @@ em{font-style:italic}
 <div id="app"></div>
 <template id="tpl">
 <div style="min-height: 100vh; background: #fff; overflow-x: hidden">
-<section style="background: linear-gradient(#EFE6DD 0, #EFE6DD calc(100% - 300px), #fff calc(100% - 300px)); border-radius: 0 0 0 0">
+<section class="hero" style="--hb: #EFE6DD; --cut: 300px">
 <header class="wrap" style="padding-top: 22px; padding-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
 <a class="back" href="index.html" style="display: flex; align-items: center; gap: 8px; padding: 10px 0; color: #2B1D17; font-size: 15px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>All work</a>
 <a href="index.html" class="serif" style="text-decoration: none; color: #2B1D17; font-size: 28px">Netta Maresky</a>
@@ -70,7 +79,7 @@ em{font-style:italic}
 <p style="font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: #4E3F37; max-width: 640px">A personal project rewriting the English experience of Bit’s Pockets pages so it reads naturally and fits the interface.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 480px"><span class="chip"><span style="color: #8C7D74; font-weight: 400">Type</span> Personal project</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Focus</span> Localization, microcopy</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Platform</span> Mobile app</span><span class="chip"><span style="color: #8C7D74; font-weight: 400">Tools</span> Figma, ChatGPT</span></div>
 </div>
-<div class="in d2" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><img class="shot" src="images/bitcover.jpg" alt="Bit app localization case study cover" style="border-radius: 24px; box-shadow: 0 40px 80px -36px rgba(43,29,23,.55)"></div>
+<div class="in d2 cover" style="position: relative; margin-top: 20px; padding-left: clamp(0px, 8vw, 120px)"><img class="shot" src="images/bitcover.jpg" alt="Bit app localization case study cover" style="border-radius: 24px; box-shadow: 0 40px 80px -36px rgba(43,29,23,.55)"></div>
 </div>
 </section><section class="sec">
 <div class="shead rv"><h2 class="h2">Problem <em>&amp; fix</em></h2></div>
@@ -83,11 +92,11 @@ em{font-style:italic}
 <div class="tile latte s6 rv" style=""><div style="position: relative; display: flex; flex-wrap: wrap; gap: 28px 32px"><span class="hide-sm" style="position: absolute; left: 22px; right: 22px; top: 21px; height: 2px; background: rgba(43,29,23,.18)"></span><div class="step"><span class="dot">1</span><span class="serif" style="font-size: 30px; line-height: 1.05">Review the translations</span><span class="cap">Compared the English text against its intended meaning and noted where it felt confusing or unnatural.</span></div><div class="step"><span class="dot">2</span><span class="serif" style="font-size: 30px; line-height: 1.05">Rebuild in Figma</span><span class="cap">Recreated the wireframes for full control over layout and text, so copy could be judged in context.</span></div><div class="step"><span class="dot">3</span><span class="serif" style="font-size: 30px; line-height: 1.05">Rewrite screen by screen</span><span class="cap">Replaced awkward translations with copy that keeps the app’s tone and fits UI constraints, iterating with AI and refining by hand.</span></div></div></div>
 </section><section class="sec">
 <div class="shead rv"><h2 class="h2">Before <em>&amp; after</em></h2><p class="intro">Flip between Bit’s original English and my rewrite of the two Pockets pages.</p></div>
-<div class="tile blue s6 rv" style="gap: 32px; height: 720px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
+<div class="tile blue s6 rv" style="gap: 32px; height: 720px; --mh: 520px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
 <div class="seg"><sc-for list="{{ modes }}" as="t" hint-placeholder-count="2"><button onClick="{{ t.pick }}" aria-pressed="{{ t.current }}" style="background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button></sc-for></div>
 <span class="sw" style="font-size: 15px; font-weight: 600; color: {{noteFg}}">{{note}}</span>
 </div>
-<div style="display: flex; justify-content: center; gap: clamp(16px, 4vw, 48px); margin-bottom: -180px">
+<div class="phones" style="display: flex; justify-content: center; gap: clamp(16px, 4vw, 48px); margin-bottom: -180px">
 <sc-if value="{{ isBefore }}" hint-placeholder-val="{{ false }}"><div class="phone sw" style="width: min(260px, 42vw)"><img src="images/bitb1.jpg" alt="Before: Bit Pockets page 1" loading="lazy"></div><div style="margin-top: 60px"><div class="phone sw" style="width: min(260px, 42vw)"><img src="images/bitb2.jpg" alt="Before: Bit Pockets page 2" loading="lazy"></div></div></sc-if>
 <sc-if value="{{ isAfter }}" hint-placeholder-val="{{ true }}"><div class="phone sw" style="width: min(260px, 42vw)"><img src="images/bita1.jpg" alt="After: Bit Pockets page 1" loading="lazy"></div><div style="margin-top: 60px"><div class="phone sw" style="width: min(260px, 42vw)"><img src="images/bita2.jpg" alt="After: Bit Pockets page 2" loading="lazy"></div></div></sc-if>
 </div></div>
@@ -96,7 +105,7 @@ em{font-style:italic}
 <div class="bento"><div class="tile esp s6 rv" style="padding: clamp(32px, 5vw, 64px); gap: 24px"><p class="serif" style="font-size: clamp(34px, 4.2vw, 58px); line-height: 1.05; color: #fff; max-width: 980px">Bit’s Pockets pages now read like they were written in English.</p><p class="body" style="max-width: 760px">Rebuilding the wireframes let me place the new copy in context to make sure it fit the UI and felt natural. Iterating with ChatGPT kept the tone consistent while improving readability, making the app feel more intuitive for English-speaking users.</p></div></div>
 </section><section class="sec" style="padding-bottom: 56px">
 <div class="bento">
-<a class="tile esp s4 lift rv" href="index.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">That’s all for now</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">Back to all work<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a class="tile esp s4 lift rv" href="index.html" style="text-decoration: none; color: #fff; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #CDBFB3">That’s all for now</span><span class="go serif" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: clamp(40px, 5vw, 64px); line-height: 1">Back to all work<svg class="nx" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
 <a class="tile blue s2 lift rv" href="mailto:netta.maresky@gmail.com" style="text-decoration: none; color: #2B1D17; min-height: 220px; justify-content: space-between"><span style="font-size: 15px; color: #6B5B52">Like what you see?</span><span class="serif" style="font-size: clamp(40px, 5vw, 64px); line-height: 1">Get in touch</span></a>
 </div>
 </section>
